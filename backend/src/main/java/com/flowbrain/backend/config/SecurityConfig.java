@@ -70,7 +70,7 @@ public class SecurityConfig {
 
         configuration.setAllowedOrigins(List.of(
                 "http://localhost:5173",
-                "https://flowbrain-x1.vercel.app"
+                "https://flowbrain-xi.vercel.app"
         ));
 
         configuration.setAllowedMethods(List.of(
